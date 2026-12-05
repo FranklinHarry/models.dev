@@ -1,0 +1,22 @@
+name = "Flint 1.1 (free)"
+release_date = "2026-12-02"
+last_updated = "2026-12-02"
+attachment = false
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = false
+knowledge = "2026-06-01"
+open_weights = true
+
+[cost]
+input = 0
+output = 0
+
+[limit]
+context = 262_144
+output = 235_929
+
+[modalities]
+input = ["text"]
+output = ["text"]
