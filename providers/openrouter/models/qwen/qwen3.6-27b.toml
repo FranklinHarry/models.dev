@@ -10,12 +10,13 @@ structured_output = true
 open_weights = true
 
 [cost]
-input = 0.3
-output = 3.2
+input = 0.249
+output = 2.43
+cache_read = 0.09462
 
 [limit]
 context = 262_144
-output = 262_144
+output = 65_536
 
 [modalities]
 input = ["text", "image", "video"]
