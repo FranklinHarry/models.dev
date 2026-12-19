@@ -1,0 +1,25 @@
+name = "Claude Mythos 5"
+family = "claude"
+release_date = "2026-10-29"
+last_updated = "2026-10-29"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+knowledge = "2026-01-01"
+open_weights = false
+
+[cost]
+input = 10
+output = 50
+cache_read = 1
+cache_write = 12.5
+
+[limit]
+context = 1_000_000
+output = 128_000
+
+[modalities]
+input = ["text", "image", "pdf"]
+output = ["text"]
