@@ -1,0 +1,22 @@
+name = "Inkling 2 Small (TEE)"
+release_date = "2026-11-09"
+last_updated = "2026-11-09"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = true
+
+[cost]
+input = 0.3
+output = 1
+cache_read = 0.03
+
+[limit]
+context = 524_288
+output = 471_859
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

@@ -1,0 +1,23 @@
+name = "GLM Latest (TEE)"
+family = "glm"
+release_date = "2026-08-19"
+last_updated = "2026-08-19"
+attachment = false
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = false
+
+[cost]
+input = 1.8
+output = 5.75
+cache_read = 0.45
+
+[limit]
+context = 1_048_576
+output = 943_718
+
+[modalities]
+input = ["text"]
+output = ["text"]
